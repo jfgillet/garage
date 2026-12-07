@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Garage</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form id="loginForm" class="card login-card">
+    <h1>Garage</h1>
+    <p class="muted">Vehicles, boats, toys and the paperwork that goes with them.</p>
+    <input id="pw" type="password" placeholder="Password" autocomplete="current-password" required>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p id="loginErr" class="err"></p>
+  </form>
+</div>
+
+<div id="app" class="hidden">
+  <header class="top">
+    <a href="#/" class="brand">Garage</a>
+    <nav>
+      <a href="#/" data-nav="dash">Dashboard</a>
+      <a href="#/list" data-nav="list">Inventory</a>
+    </nav>
+    <div class="top-actions">
+      <span id="saveState" class="save-state"></span>
+      <button class="btn small" id="addBtn">+ Add</button>
+      <button class="btn small ghost" id="menuBtn" title="More">&#8942;</button>
+      <div id="menu" class="menu hidden">
+        <button data-act="csv">Export CSV</button>
+        <button data-act="json">Download backup (JSON)</button>
+        <button data-act="reload">Reload from GitHub</button>
+        <button data-act="logout">Sign out</button>
+      </div>
+    </div>
+  </header>
+  <main id="view"></main>
+</div>
+
+<dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+<script src="app.js"></script>
+</body>
+</html>

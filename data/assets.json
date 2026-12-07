@@ -1,0 +1,1195 @@
+{
+  "version": 1,
+  "updated": "2026-12-05T23:12:46Z",
+  "assets": [
+    {
+      "id": "150341f3",
+      "status": "Active",
+      "type": "Car",
+      "make": "Toyota",
+      "model": "Highlander Limited 4WD",
+      "year": 2013,
+      "serial": "5TDDK3EH9DS268138",
+      "purchaseDate": "2023-10-04",
+      "insurance": "Travelers",
+      "regExp": null,
+      "purchasePrice": 10200,
+      "saleDate": null,
+      "notes": "Bought from Sara's parents; filed title transfer as gifted to us. 197,703 miles at purchase.",
+      "parentId": null,
+      "specs": {
+        "Oil Filter": "04152-YZZA1",
+        "Oil Type": "0W-20 Synthetic",
+        "Oil Amount": "6.4 Qt"
+      },
+      "maintenance": [
+        {
+          "id": "3def27a1",
+          "date": "2024-05-01",
+          "description": "Oil Change & Filter",
+          "nextDue": "210000 miles",
+          "meter": "200053",
+          "notes": null
+        },
+        {
+          "id": "c80c79a6",
+          "date": "2026-01-01",
+          "description": "Oil Change & Filter",
+          "nextDue": "217000 miles",
+          "meter": "207013",
+          "notes": null
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "ff8f3009",
+      "status": "Active",
+      "type": "Car",
+      "make": "Ford",
+      "model": "Explorer XLT",
+      "year": 2022,
+      "serial": "1FMSK8DH0NGC05958",
+      "purchaseDate": "2022-10-22",
+      "insurance": "Travelers",
+      "regExp": null,
+      "purchasePrice": 48370,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {
+        "Oil Filter": "FL-910S / FRAM: PH3614",
+        "Oil Type": "5W-30 Synthetic",
+        "Oil Amount": "5.1 Qt"
+      },
+      "maintenance": [
+        {
+          "id": "43df599d",
+          "date": "2023-11-24",
+          "description": "Oil & Filter Change",
+          "nextDue": "29622 miles",
+          "meter": "19622",
+          "notes": null
+        },
+        {
+          "id": "607ab690",
+          "date": "2024-06-01",
+          "description": "Oil & Filter Change",
+          "nextDue": "39515 miles",
+          "meter": "29515",
+          "notes": null
+        },
+        {
+          "id": "3354e6ea",
+          "date": "2025-12-01",
+          "description": "Oil and filter change",
+          "nextDue": "71082 miles",
+          "meter": "61082",
+          "notes": null
+        }
+      ],
+      "docs": [
+        {
+          "kind": "Receipt",
+          "name": "Records-2022 Ford Explorer XLT.pdf",
+          "path": "docs/ff8f3009/Records-2022 Ford Explorer XLT.pdf",
+          "size": 1448847,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "ffb2f36d",
+      "status": "Active",
+      "type": "Truck",
+      "make": "Ford",
+      "model": "F150 Lariat White",
+      "year": 2020,
+      "serial": "1FTEW1EP2LFB71348",
+      "purchaseDate": "2021-05-10",
+      "insurance": "Travelers",
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {
+        "Oil Filter": "CH11955",
+        "Oil Type": "5W-30 Synthetic",
+        "Oil Amount": "6 Qt"
+      },
+      "maintenance": [
+        {
+          "id": "4d994d5f",
+          "date": "2023-09-01",
+          "description": "Oil Change, Oil Filter, Air Filter, Cabin Filter",
+          "nextDue": "72000 miles",
+          "meter": "62000",
+          "notes": null
+        },
+        {
+          "id": "a0061893",
+          "date": "2024-01-01",
+          "description": "Oil Change, oil filter",
+          "nextDue": "81300 miles",
+          "meter": "71300",
+          "notes": null
+        },
+        {
+          "id": "7ff8a938",
+          "date": "2024-07-01",
+          "description": "Oil Change, oil filter",
+          "nextDue": "91300 miles",
+          "meter": "81300",
+          "notes": null
+        },
+        {
+          "id": "0e4dba0f",
+          "date": "2026-03-01",
+          "description": "Oil Change, oil filter",
+          "nextDue": "123180 miles",
+          "meter": "113180",
+          "notes": null
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "161bea67",
+      "status": "Traded",
+      "type": "Truck",
+      "make": "Ford",
+      "model": "Expedition Max White",
+      "year": 2019,
+      "serial": "1FMJK1MTXKEA49152",
+      "purchaseDate": "2021-04-30",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": "2022-10-22",
+      "notes": "Traded in for 2022 Explorer",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "d46e2c60",
+      "status": "Sold",
+      "type": "ATV",
+      "make": "Bombardier",
+      "model": "Can Am Quest 650",
+      "year": 2003,
+      "serial": "2BVCGPC183V000067",
+      "purchaseDate": "2006-09-30",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": "2023",
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "572d4a23",
+      "status": "Active",
+      "type": "ATV",
+      "make": "Polaris",
+      "model": "Ranger XP 900 EPS Sunset Red LE (R14UH9EAS)",
+      "year": 2014,
+      "serial": "4XAUH9EA0EG867954",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "2022-12-31",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {
+        "Oil Filter": "2540086",
+        "Oil Type": "PS-4",
+        "Oil Amount": "2.5 Qt",
+        "Oil Change Kit": "2879323"
+      },
+      "maintenance": [
+        {
+          "id": "c821be37",
+          "date": "2022-12-15",
+          "description": "Oil Change and Filter",
+          "nextDue": "12/1/2023 or 1,000 miles",
+          "meter": "1900",
+          "notes": null
+        },
+        {
+          "id": "bf080723",
+          "date": "2023-10-20",
+          "description": "Rear Transmission Fluid",
+          "nextDue": "1000 miles",
+          "meter": "2050",
+          "notes": "Oil Type: Polaris AGL Fluid (Automatic Gear Case); Oil Amount: 41 Fl Oz"
+        },
+        {
+          "id": "07184949",
+          "date": "2023-10-20",
+          "description": "Front Gear Case",
+          "nextDue": "1000 miles",
+          "meter": "2050",
+          "notes": "Oil Type: Polaris Demand Drive Fluid; Oil Amount: 9.3 Fl Oz"
+        }
+      ],
+      "docs": [
+        {
+          "kind": "Manual",
+          "name": "SuperATV Heater Kit Install.pdf",
+          "path": "docs/572d4a23/SuperATV Heater Kit Install.pdf",
+          "size": 2073280,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Manual",
+          "name": "Polaris Ranger Owners Manual 2014.pdf",
+          "path": "docs/572d4a23/Polaris Ranger Owners Manual 2014.pdf",
+          "size": 7960363,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "a9542dc4",
+      "status": "Sold",
+      "type": "ATV",
+      "make": "Coolster",
+      "model": "ATV-3125XR8-U",
+      "year": 2016,
+      "serial": "L6ZSCJLA2H1034948",
+      "purchaseDate": "2021-11-22",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 1000,
+      "saleDate": "2025-05-30",
+      "notes": "SOLD to Mike Darrio",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [
+        {
+          "id": "98950405",
+          "date": "2022-01-01",
+          "description": "Replaced Spark Plug",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "56b23f4e",
+      "status": "Active",
+      "type": "ATV",
+      "make": "Polaris",
+      "model": "Sportsman 850 FP",
+      "year": 2015,
+      "serial": "4XASXE853FA216274",
+      "purchaseDate": "2025-09-24",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": 3000,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "b5fcff80",
+      "status": "Active",
+      "type": "ATV",
+      "make": "Can-Am",
+      "model": "Outlander 570",
+      "year": 2018,
+      "serial": "3JBLKAT40JJ000014",
+      "purchaseDate": "2025-09-24",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": 3500,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {
+        "Oil Type": "5W-40",
+        "Gear Oil": "75W-90",
+        "Spark Plug": "DCPR8E (4339)",
+        "Air Filter Cleaner": "707800371"
+      },
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "c9a0df60",
+      "status": "Active",
+      "type": "Boat",
+      "make": "Lund",
+      "model": "WC14 Aluminum",
+      "year": 1994,
+      "serial": "ZLU03063K394",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "2023-12-31",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "ef0f77cb",
+      "status": "Sold",
+      "type": "Boat",
+      "make": "Glastron",
+      "model": "GS205",
+      "year": 1999,
+      "serial": "GLA18404E999",
+      "purchaseDate": "2016-07-24",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": 8000,
+      "saleDate": "2025-06-29",
+      "notes": "SOLD to Hunter Stanger for $5,000 including trailer",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [
+        {
+          "id": "8d880d85",
+          "date": "2022-10-15",
+          "description": "Winterized",
+          "nextDue": "Fall 2023",
+          "meter": null,
+          "notes": null
+        },
+        {
+          "id": "6b3aca9a",
+          "date": "2023-10-15",
+          "description": "Winterized",
+          "nextDue": "Fall 2024",
+          "meter": null,
+          "notes": null
+        },
+        {
+          "id": "4b2bc295",
+          "date": "2023-10-15",
+          "description": "Replaced Lower Unit Oil",
+          "nextDue": "100 hours",
+          "meter": null,
+          "notes": "Oil Type: 75W-90; Oil Amount: 2.1 liters"
+        },
+        {
+          "id": "794dac90",
+          "date": "2024-07-25",
+          "description": "HALBERG MARINE: Repaired starboard side cooling system & replaced impeller.",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": [
+        {
+          "kind": "Bill of sale",
+          "name": "1999 Glastron SOLD Bill of Sale.jpg",
+          "path": "docs/ef0f77cb/1999 Glastron SOLD Bill of Sale.jpg",
+          "size": 489540,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Title",
+          "name": "1999 Glastron Title SOLD.jpg",
+          "path": "docs/ef0f77cb/1999 Glastron Title SOLD.jpg",
+          "size": 1169273,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "f0ed9f04",
+      "status": "Active",
+      "type": "Boat",
+      "make": "Mirrorcraft",
+      "model": "1625 Aggressor",
+      "year": 1999,
+      "serial": "MRR50657I899",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "2023-12-31",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "72b84ceb",
+      "status": "Active",
+      "type": "Boat",
+      "make": "Premier",
+      "model": "Castaway 23 Pontoon",
+      "year": 2009,
+      "serial": "PMY4290H809",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "2023-12-31",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "cc334013",
+      "status": "Active",
+      "type": "Boat",
+      "make": "Lund",
+      "model": "Tyee 208GL",
+      "year": 2014,
+      "serial": "LBBV3096E414",
+      "purchaseDate": "2021-03-25",
+      "insurance": "Travelers",
+      "regExp": null,
+      "purchasePrice": 55000,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": [
+        {
+          "kind": "Title",
+          "name": "Lund Boat Title etc.pdf",
+          "path": "docs/cc334013/Lund Boat Title etc.pdf",
+          "size": 346811,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Title",
+          "name": "WI Title - 2014 Lund.pdf",
+          "path": "docs/cc334013/WI Title - 2014 Lund.pdf",
+          "size": 150532,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Receipt",
+          "name": "Scheels Receipts New Electronics 2025-05-30.pdf",
+          "path": "docs/cc334013/Scheels Receipts New Electronics 2025-05-30.pdf",
+          "size": 886846,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Receipt",
+          "name": "Electronics Install Charge 2025.png",
+          "path": "docs/cc334013/Electronics Install Charge 2025.png",
+          "size": 41110,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Photo",
+          "name": "Hull Number.jpg",
+          "path": "docs/cc334013/Hull Number.jpg",
+          "size": 1471082,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Registration",
+          "name": "ND Temporary Permit- Chris M 2019.pdf",
+          "path": "docs/cc334013/ND Temporary Permit- Chris M 2019.pdf",
+          "size": 67270,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Manual",
+          "name": "Helix Install Manual.pdf",
+          "path": "docs/cc334013/Helix Install Manual.pdf",
+          "size": 4100195,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Manual",
+          "name": "Lowrance HDS Live Install Manual.pdf",
+          "path": "docs/cc334013/Lowrance HDS Live Install Manual.pdf",
+          "size": 4593840,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "227ead3f",
+      "status": "Active",
+      "type": "Golf Cart",
+      "make": "Club Car",
+      "model": "Precedent i2  Electric",
+      "year": 2006,
+      "serial": "PQ0627-644864",
+      "purchaseDate": null,
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [
+        {
+          "id": "c898c1ac",
+          "date": "2019",
+          "description": "Replaced batteries",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "0967af76",
+      "status": "Active",
+      "type": "Golf Cart",
+      "make": "ICON",
+      "model": "ICON i20X",
+      "year": 2026,
+      "serial": "ML2511012089",
+      "purchaseDate": "2026-04-02",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": 12366.13,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": [
+        {
+          "kind": "Manual",
+          "name": "ICON X User Manual 2026.pdf",
+          "path": "docs/0967af76/ICON X User Manual 2026.pdf",
+          "size": 6176196,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Receipt",
+          "name": "ICON i20X Purchase Invoice 2026.04.02.pdf",
+          "path": "docs/0967af76/ICON i20X Purchase Invoice 2026.04.02.pdf",
+          "size": 98095,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "57cfda1b",
+      "status": "Active",
+      "type": "Snowmobile",
+      "make": "Yamaha",
+      "model": "Vmax 600 Touring (VX600STU)",
+      "year": 1995,
+      "serial": "8CC005452",
+      "purchaseDate": "2021-12-30",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 3000,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [
+        {
+          "id": "015a0e3e",
+          "date": "2022 Winter",
+          "description": "Replaced plugs, cleaned carbs, replaced exhaust seal",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": [
+        {
+          "kind": "Registration",
+          "name": "1995 Yamaha VMax 600 Reg.pdf",
+          "path": "docs/57cfda1b/1995 Yamaha VMax 600 Reg.pdf",
+          "size": 1103030,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Manual",
+          "name": "Yamaha Vmax manual.pdf",
+          "path": "docs/57cfda1b/Yamaha Vmax manual.pdf",
+          "size": 4474166,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "fc261298",
+      "status": "Active",
+      "type": "Snowmobile",
+      "make": "Polaris",
+      "model": "Indy 700 XC SP",
+      "year": 2000,
+      "serial": "4XASP7ASXYB043805",
+      "purchaseDate": "2021-11-28",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 2100,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [
+        {
+          "id": "13f2bc85",
+          "date": "2021 Winter",
+          "description": "Replace plugs",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": [
+        {
+          "kind": "Registration",
+          "name": "2000 Polaris 700 Reg.pdf",
+          "path": "docs/fc261298/2000 Polaris 700 Reg.pdf",
+          "size": 982870,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "31d071ae",
+      "status": "Active",
+      "type": "Snowmobile",
+      "make": "Polaris",
+      "model": "Indy 500 XC SP",
+      "year": 2003,
+      "serial": "SN1NP5AS83C3O7950",
+      "purchaseDate": "2021-11-28",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 2500,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [
+        {
+          "id": "bbd13cfb",
+          "date": "2022 Winter",
+          "description": "Replaced ski arms, etc (repair damage from Chop crash",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": [
+        {
+          "kind": "Registration",
+          "name": "2003 Polaris 500 Reg.pdf",
+          "path": "docs/31d071ae/2003 Polaris 500 Reg.pdf",
+          "size": 1036076,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "6d39ff80",
+      "status": "Active",
+      "type": "Snowmobile",
+      "make": "Polaris",
+      "model": "Indy 600 XC SP Legacy",
+      "year": 2004,
+      "serial": "SN1NP6ES64C412407",
+      "purchaseDate": "2023-07-15",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 2250,
+      "saleDate": null,
+      "notes": "Bought from Scott Larson",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "c7fd7dc4",
+      "status": "Active",
+      "type": "Snowmobile",
+      "make": "Polaris",
+      "model": "Indy 500 XC SP",
+      "year": 2005,
+      "serial": "SN1NP5CS95C502990",
+      "purchaseDate": "2021-11-29",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 2600,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [
+        {
+          "id": "b87f0462",
+          "date": "2021 Winter",
+          "description": "Replace plugs",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": [
+        {
+          "kind": "Registration",
+          "name": "2005 Polaris 500 Reg.pdf",
+          "path": "docs/c7fd7dc4/2005 Polaris 500 Reg.pdf",
+          "size": 566979,
+          "added": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "66827bcc",
+      "status": "Active",
+      "type": "Snowmobile",
+      "make": "Polaris",
+      "model": "Indy Classic FS",
+      "year": 2006,
+      "serial": "SN1PD7ESX6C643188",
+      "purchaseDate": "2025-09-24",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": 1000,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "7bf276f0",
+      "status": "Active",
+      "type": "Trailer",
+      "make": "Midi",
+      "model": "Boat Trailer-Lund",
+      "year": 1994,
+      "serial": "1MDARER16RA660296",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "Permanent",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "5018eb6b",
+      "status": "Sold",
+      "type": "Trailer",
+      "make": "Midi",
+      "model": "Glastron Trailer",
+      "year": 1999,
+      "serial": "1MDBB5R11XA061151",
+      "purchaseDate": "2016-07-24",
+      "insurance": "Progressive",
+      "regExp": "Permanent",
+      "purchasePrice": null,
+      "saleDate": "2025-06-29",
+      "notes": "SOLD to Hunter Stanger",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "1d545759",
+      "status": "Active",
+      "type": "Trailer",
+      "make": "Yach",
+      "model": "Boat Trailer-Mirrorcraft",
+      "year": 1999,
+      "serial": "4A1001815X0246274",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "Permanent",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "584f78fc",
+      "status": "Active",
+      "type": "Trailer",
+      "make": "Kara",
+      "model": "Pontoon Trailer",
+      "year": 2009,
+      "serial": "5KTPS29209F565264",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "Permanent",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "fa4980a4",
+      "status": "Active",
+      "type": "Trailer",
+      "make": "HHTS",
+      "model": "5.5x10 Flatbed Utility",
+      "year": 2014,
+      "serial": "533US1011EC232894",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "Permanent",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "a6e1e13d",
+      "status": "Active",
+      "type": "Trailer",
+      "make": "Wells Cargo",
+      "model": "5x8.5 Enclosed",
+      "year": 2015,
+      "serial": "575200D15FH286868",
+      "purchaseDate": "2021-11-05",
+      "insurance": "Progressive",
+      "regExp": "Permanent",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "e58c59fa",
+      "status": "Active",
+      "type": "Trailer",
+      "make": "Boat Mate",
+      "model": "Lund Boat Trailer 6k",
+      "year": 2014,
+      "serial": "5A7BB212XFT000048",
+      "purchaseDate": "2021-04-03",
+      "insurance": "Progressive",
+      "regExp": "2028-02-01",
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": "Trailer for 2014 Lund Boat",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "36a6680a",
+      "status": "Active",
+      "type": "Trailer",
+      "make": "Aluma",
+      "model": "8622 Snowmobile Trailer 22'",
+      "year": 2021,
+      "serial": "1YGSF2220MB228030",
+      "purchaseDate": "2026-07-30",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": 4000,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "503cb896",
+      "status": "Sold",
+      "type": "Trailer",
+      "make": null,
+      "model": "8' White Enclosed",
+      "year": null,
+      "serial": null,
+      "purchaseDate": null,
+      "insurance": "Travelers",
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": "2025-06-15",
+      "notes": "Gave to Justin Vojtech",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "f60f6bd9",
+      "status": "Active",
+      "type": "Tractor",
+      "make": "Mahindra",
+      "model": "1626, 1626H HST Tractor (2HMM-6)",
+      "year": 2018,
+      "serial": "162611128",
+      "purchaseDate": "2025-09-24",
+      "insurance": "Progressive",
+      "regExp": null,
+      "purchasePrice": 25000,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "e9991423",
+      "status": "Active",
+      "type": "Tractor",
+      "make": "John Deer",
+      "model": "Riding Lawn Mower- X680",
+      "year": 2016,
+      "serial": null,
+      "purchaseDate": "2025-09-24",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 2500,
+      "saleDate": null,
+      "notes": null,
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": []
+    },
+    {
+      "id": "40a0ab8b",
+      "status": "Active",
+      "type": "Motor",
+      "make": "Mercury",
+      "model": "Verado 300HP Outboard (1302V23KD)",
+      "year": 2014,
+      "serial": "2B040604",
+      "purchaseDate": null,
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": "cc334013",
+      "specs": {
+        "Oil Filter": "877769K01 Merc (877769Q01 Quicksilver)",
+        "Oil Type": "25W-40 (Merc or Quicksilver)",
+        "Oil Amount": "7.5 Quarts",
+        "Oil Change Kit": "8M0169544 - Quicksilver",
+        "Parts catalog": "https://www.mercurymarine.com/en/us/parts-and-accessories/parts-catalog"
+      },
+      "maintenance": [
+        {
+          "id": "3ece19bc",
+          "date": "2023-05-01",
+          "description": "Oil & Filter Change",
+          "nextDue": "Spring 2024",
+          "meter": null,
+          "notes": null
+        },
+        {
+          "id": "2be05666",
+          "date": "2024-04-27",
+          "description": "Oil & Filter Change",
+          "nextDue": "Spring 2025",
+          "meter": null,
+          "notes": null
+        },
+        {
+          "id": "fca83dc3",
+          "date": "2026-05-21",
+          "description": "Oil & Filter Change",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "19454ad2",
+      "status": "Active",
+      "type": "Motor",
+      "make": "Mercury",
+      "model": "Kicker 9.9HP Command Thrust (1F10462KK)",
+      "year": 2014,
+      "serial": "0R600559",
+      "purchaseDate": null,
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": null,
+      "parentId": "cc334013",
+      "specs": {
+        "Oil Filter": "35-822626K03",
+        "Oil Type": "25W-40 (Merc or Quicksilver)",
+        "Oil Amount": "2 Quarts",
+        "Part note": "26-16162 2. Lower Unit oil seal"
+      },
+      "maintenance": [
+        {
+          "id": "24f0c396",
+          "date": null,
+          "description": "NEED Service - Won't start",
+          "nextDue": "Spring 2024",
+          "meter": null,
+          "notes": null,
+          "open": true
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "e05f5eee",
+      "status": "Active",
+      "type": "Motor",
+      "make": "Suzuki",
+      "model": "60HP Outboard (DF60)",
+      "year": 2000,
+      "serial": "06001F-031245",
+      "purchaseDate": null,
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": "Imported without a boat assigned - set \"Mounted on\".",
+      "parentId": null,
+      "specs": {
+        "Oil Filter": "16510-87J01",
+        "Oil Type": "10W-40 (Ecstar V7000)",
+        "Oil Amount": "5.1 Quarts",
+        "Oil Change Kit": "PVS00008",
+        "Gear Oil": "SAE-90"
+      },
+      "maintenance": [
+        {
+          "id": "43767a1d",
+          "date": "2023-05-01",
+          "description": "Oil & Filter Change",
+          "nextDue": "Spring 2024",
+          "meter": null,
+          "notes": null
+        },
+        {
+          "id": "8b82c2b9",
+          "date": "2026-05-21",
+          "description": "Oil & Filter Change",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "661b9777",
+      "status": "Active",
+      "type": "Motor",
+      "make": "Suzuki",
+      "model": "200HP Outboard (DF200)",
+      "year": 2007,
+      "serial": "20001F-880929",
+      "purchaseDate": null,
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": null,
+      "saleDate": null,
+      "notes": "Imported without a boat assigned - set \"Mounted on\".",
+      "parentId": null,
+      "specs": {
+        "Oil Filter": "16510-96J10",
+        "Oil Type": "10W-40 (Ecstar V7000)",
+        "Oil Amount": "9 Quarts",
+        "Oil Change Kit": "PVS00016",
+        "Gear Oil": "SAE-90"
+      },
+      "maintenance": [
+        {
+          "id": "0acee4b5",
+          "date": "2023-05-01",
+          "description": "Oil & Filter Change",
+          "nextDue": "Spring 2024",
+          "meter": null,
+          "notes": null
+        },
+        {
+          "id": "3809dc9d",
+          "date": "2026-05-22",
+          "description": "Oil & Filter Change",
+          "nextDue": null,
+          "meter": null,
+          "notes": null
+        }
+      ],
+      "docs": []
+    },
+    {
+      "id": "2d583157",
+      "status": "Active",
+      "type": "Truck",
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "year": 2023,
+      "serial": "1GCPTEEK3P1217222",
+      "purchaseDate": "2026-04-20",
+      "insurance": null,
+      "regExp": null,
+      "purchasePrice": 32897,
+      "saleDate": null,
+      "meter": "30004",
+      "meterDate": "2026-04-20",
+      "notes": "Added from purchase docs (Mauer Main Chevrolet, Anoka). Certified pre-owned; Mauer Elite Protection service contract on file. Confirm details.",
+      "parentId": null,
+      "specs": {},
+      "maintenance": [],
+      "docs": [
+        {
+          "kind": "Bill of sale",
+          "name": "2023 Chevy Colorado Purchase Info.pdf",
+          "path": "docs/2d583157/2023 Chevy Colorado Purchase Info.pdf",
+          "size": 5702773,
+          "added": "2026-12-05"
+        },
+        {
+          "kind": "Other",
+          "name": "2023 Chevy Colorado Extended Warranty.pdf",
+          "path": "docs/2d583157/2023 Chevy Colorado Extended Warranty.pdf",
+          "size": 301357,
+          "added": "2026-12-05"
+        }
+      ]
+    }
+  ]
+}
