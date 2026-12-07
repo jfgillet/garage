@@ -381,12 +381,16 @@ async function openDoc(d) {
   const w = window.open('', '_blank');
   try {
     const blob = await (await api('docs?path=' + encodeURIComponent(d.path))).blob();
-    const typed = blob.type && blob.type !== 'application/octet-stream' ? blob : new Blob([blob], { type: guessType(d.name) });
-    const url = URL.createObjectURL(typed);
-    if (w) w.location = url; else location.href = url;
+    // GitHub sends raw files as text/plain, so set the type from the file name
+    const type = guessType(d.name);
+    const url = URL.createObjectURL(new Blob([blob], { type }));
+    if (type === 'application/octet-stream') { // can't preview: download with its real name
+      if (w) w.close();
+      const el = Object.assign(document.createElement('a'), { href: url, download: d.name }); document.body.appendChild(el); el.click(); el.remove();
+    } else if (w) w.location = url; else location.href = url;
   } catch (e) { if (w) w.close(); alert('Could not open: ' + e.message); }
 }
-const guessType = (n) => ({ pdf: 'application/pdf', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', gif: 'image/gif', webp: 'image/webp', heic: 'image/heic', txt: 'text/plain' }[n.split('.').pop().toLowerCase()] || 'application/octet-stream');
+const guessType = (n) => ({ pdf: 'application/pdf', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', gif: 'image/gif', webp: 'image/webp', heic: 'image/heic', txt: 'text/plain', csv: 'text/csv' }[n.split('.').pop().toLowerCase()] || 'application/octet-stream');
 async function deleteDoc(a, i) {
   const d = a.docs[i];
   if (!confirm(`Remove ${d.name}? (It stays recoverable in GitHub history.)`)) return;
