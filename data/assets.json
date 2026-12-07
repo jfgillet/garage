@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-05T23:12:46Z",
+  "updated": "2026-12-07T16:37:28.006Z",
   "assets": [
     {
       "id": "150341f3",
@@ -529,7 +529,7 @@
     },
     {
       "id": "227ead3f",
-      "status": "Active",
+      "status": "Sold",
       "type": "Golf Cart",
       "make": "Club Car",
       "model": "Precedent i2  Electric",
@@ -553,7 +553,10 @@
           "notes": null
         }
       ],
-      "docs": []
+      "docs": [],
+      "meter": null,
+      "meterDate": null,
+      "salePrice": null
     },
     {
       "id": "0967af76",
